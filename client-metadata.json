@@ -1,0 +1,19 @@
+{
+  "client_id": "https://getndako.app/client-metadata.json",
+  "client_name": "Ndako",
+  "client_uri": "https://getndako.app",
+  "redirect_uris": [
+    "http://127:0.0.1:8000/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "scope": "atproto",
+  "token_endpoint_auth_method": "none",
+  "application_type": "web",
+  "dpop_bound_access_tokens": true
+}
